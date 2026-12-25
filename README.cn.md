@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Zsh patched to support Actually Portable Executables git://git.code.sf.net/p/zsh/code (upstream pending)
+Mirror of the Z shell source code repository.
 
 [![x-cmd/install — zsh Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/zsh.svg?lang=zh)](https://x-cmd.com/install/zsh)
 
@@ -14,39 +14,40 @@ x install zsh
 
 ## 代码洞察
 
-合计: **116,644** 行代码（覆盖前 5 种语言、共 **126** 个文件）。
+合计: **122,057** 行代码（覆盖前 5 种语言、共 **135** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 106,619 | 23,126 | 12,523 | 86 |
-| CHeader | 4,955 | 1,705 | 741 | 11 |
-| Zsh | 1,671 | 463 | 259 | 13 |
-| Sh | 1,168 | 203 | 135 | 9 |
-| Autoconf | 776 | 263 | 245 | 7 |
+| C | 111,236 | 24,124 | 12,988 | 92 |
+| CHeader | 4,946 | 1,693 | 734 | 11 |
+| Zsh | 2,458 | 553 | 330 | 16 |
+| Sh | 1,195 | 206 | 137 | 9 |
+| Autoconf | 779 | 260 | 241 | 7 |
 
 ## 源代码
 
-- **上游仓库**: <https://github.com/jart/zsh>
+- **上游仓库**: <https://github.com/zsh-users/zsh>
+- **官网**: <http://www.zsh.org>
 - **许可证**: NOASSERTION
 
 ## 流行度
 
-- **Star**: 17 · **Fork**: 3 · **开放 issue**: 0 · **贡献者**: 185
+- **Star**: 4,366 · **Fork**: 528 · **开放 issue**: 0 · **贡献者**: 293
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 0 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 11400
+- **发布数**: 0 · **已合并 PR**: 0 · **开放 PR**: 11 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 13005
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 22 |
+| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 0 | 34 |
+| 90d | 2026-09-26 | 0 | 0 | 4 | 0 | 0 | 50 |
+| last180d | 2026-06-28 | 0 | 0 | 5 | 0 | 0 | 139 |
+| 360d | 2025-12-30 | 0 | 0 | 9 | 0 | 0 | 411 |
+| last720d | 2025-01-04 | 0 | 0 | 9 | 0 | 0 | 659 |
 
 ## 改进这些数据
 
@@ -57,4 +58,4 @@ zsh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:18:52Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T02:21:39Z._

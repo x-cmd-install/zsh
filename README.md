@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Zsh patched to support Actually Portable Executables git://git.code.sf.net/p/zsh/code (upstream pending)
+Mirror of the Z shell source code repository.
 
 [![x-cmd/install — zsh Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/zsh.svg)](https://x-cmd.com/install/zsh)
 
@@ -14,39 +14,40 @@ x install zsh
 
 ## Code insight
 
-Total: **116,644** lines of code across **126** files in the top 5 languages.
+Total: **122,057** lines of code across **135** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 106,619 | 23,126 | 12,523 | 86 |
-| CHeader | 4,955 | 1,705 | 741 | 11 |
-| Zsh | 1,671 | 463 | 259 | 13 |
-| Sh | 1,168 | 203 | 135 | 9 |
-| Autoconf | 776 | 263 | 245 | 7 |
+| C | 111,236 | 24,124 | 12,988 | 92 |
+| CHeader | 4,946 | 1,693 | 734 | 11 |
+| Zsh | 2,458 | 553 | 330 | 16 |
+| Sh | 1,195 | 206 | 137 | 9 |
+| Autoconf | 779 | 260 | 241 | 7 |
 
 ## Source
 
-- **Upstream**: <https://github.com/jart/zsh>
+- **Upstream**: <https://github.com/zsh-users/zsh>
+- **Homepage**: <http://www.zsh.org>
 - **License**: NOASSERTION
 
 ## Popularity
 
-- **Stars**: 17 · **Forks**: 3 · **Open issues**: 0 · **Contributors**: 185
+- **Stars**: 4,366 · **Forks**: 528 · **Open issues**: 0 · **Contributors**: 293
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 11400
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 11 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 13005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-25 | 0 | 0 | 2 | 0 | 0 | 22 |
+| last60d | 2026-10-26 | 0 | 0 | 3 | 0 | 0 | 34 |
+| 90d | 2026-09-26 | 0 | 0 | 4 | 0 | 0 | 50 |
+| last180d | 2026-06-28 | 0 | 0 | 5 | 0 | 0 | 139 |
+| 360d | 2025-12-30 | 0 | 0 | 9 | 0 | 0 | 411 |
+| last720d | 2025-01-04 | 0 | 0 | 9 | 0 | 0 | 659 |
 
 ## Improve this data
 
@@ -57,4 +58,4 @@ Install metadata for zsh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:18:51Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T02:21:38Z._
