@@ -1,227 +1,42 @@
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.12
-  origversion: 4.3.12-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.14
-  origversion: 4.3.14-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.17
-  origversion: 4.3.17-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 5.0.1
-  origversion: 5.0.1-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 5.0.2
-  origversion: 5.0.2-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: "5.1"
-  origversion: 5.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: "5.8"
-  origversion: 5.8-1
-  status: outdated
-  vulnerable: true
-- repo: amazon_1
-  subrepo: main
-  srcname: zsh
-  visiblename: zsh
-  version: 5.0.2
-  origversion: 5.0.2-14.15.amzn1
-  status: outdated
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Shells
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: zsh
-  visiblename: zsh
-  version: 5.0.2
-  origversion: 5.0.2-31.17.amzn1
-  status: outdated
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Shells
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: zsh
-  visiblename: zsh
-  version: 5.0.2
-  origversion: 5.0.2-33.18.amzn1
-  status: outdated
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Shells
-  vulnerable: true
-- repo: amazon_2
-  srcname: zsh
-  visiblename: zsh
-  version: 5.3.1
-  origversion: 5.3.1-7.amzn2
-  status: legacy
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Shells
-  vulnerable: true
-- repo: amazon_2
-  srcname: zsh
-  visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-1.amzn2.0.2
-  status: legacy
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: zsh
-  visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-1.amzn2
-  status: legacy
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: zsh
-  visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-2.amzn2.0.1
-  status: legacy
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: zsh
-  visiblename: zsh
-  version: 5.7.1
-  origversion: 5.7.1-6.amzn2.0.1
-  status: legacy
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: aixtoolbox
-  srcname: zsh
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-1
-  status: outdated
-  summary: A powerful interactive shell
-  licenses:
-    - BSD
-  categories:
-    - System Environment/Shells
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: zsh
-  binnames:
-    - zsh-common
-    - zsh
-    - zsh-doc
-    - zsh-static
-    - zsh-dev
-  visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-2
-  status: newest
-  maintainers:
-    - pkg-zsh-devel@lists.alioth.debian.org
-    - abe@debian.org
-    - ft@bewatermyfriend.org
-    - mika@debian.org
-    - richih@debian.org
-  categories:
-    - shells
-- repo: distri
+- repo: manjaro_stable
+  subrepo: extra
   srcname: zsh
   binname: zsh
   visiblename: zsh
-  version: 5.6.2
-  origversion: 5.6.2-9
-  status: outdated
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: zsh
-  visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-6.el8
-  status: outdated
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openindiana
-  subrepo: hipster
-  srcname: zsh
-  binname: shell/zsh
-  visiblename: zsh
   version: 5.9.2
-  origversion: null
+  origversion: 5.9.2-1
+  status: outdated
+  summary: A very advanced and programmable command interpreter (shell) for UNIX
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: 5.9.3
+  origversion: 5.9.3-1
   status: newest
-  summary: Z Shell (zsh)
-  categories:
-    - System/Shells
-- repo: eurolinux_8
-  subrepo: baseos
+  summary: Info, HTML and PDF format of the ZSH documentation
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: 5.9.3
+  origversion: 5.9.3-1
+  status: newest
+  summary: A very advanced and programmable command interpreter (shell) for UNIX
+  licenses:
+    - custom
+- repo: aix_osp
   srcname: zsh
   visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-6.el8_1.2
-  status: outdated
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
+  version: 5.4.2
+  origversion: 5.4.2-1
+  status: legacy
   vulnerable: true
 - repo: adelie_current
   subrepo: system
@@ -249,6 +64,17 @@
     - djt@hxx.in
   licenses:
     - Zsh AND BSD-3-Clause AND GPL-2.0+ AND GPL-2.0-only AND Artistic-1.0-Perl AND MIT AND GPL-1.0+
+- repo: aixtoolbox
+  srcname: zsh
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-1
+  status: outdated
+  summary: A powerful interactive shell
+  licenses:
+    - BSD
+  categories:
+    - System Environment/Shells
 - repo: adelie_current
   subrepo: system
   srcname: zsh
@@ -262,6 +88,13 @@
     - djt@hxx.in
   licenses:
     - Zsh AND BSD-3-Clause AND GPL-2.0+ AND GPL-2.0-only AND Artistic-1.0-Perl AND MIT AND GPL-1.0+
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: "5.7"
+  origversion: 5.7-1
+  status: legacy
+  vulnerable: true
 - repo: adelie_current
   subrepo: system
   srcname: zsh
@@ -473,7 +306,7 @@
 - repo: aerynos
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Extensible shell designed for interactive use
@@ -1002,110 +835,6 @@
 - repo: alpine_3_20
   subrepo: main
   srcname: zsh
-  binname: android-tools-zsh-completion
-  visiblename: android-tools-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for android-tools
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: bzr-zsh-completion
-  visiblename: bzr-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for bzr
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: composer-zsh-completion
-  visiblename: composer-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for composer
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: cvs-zsh-completion
-  visiblename: cvs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for cvs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: gcc-zsh-completion
-  visiblename: gcc-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for gcc
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: git-zsh-completion
-  visiblename: git-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for git
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: graphicsmagick-zsh-completion
-  visiblename: graphicsmagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for graphicsmagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: imagemagick-zsh-completion
-  visiblename: imagemagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zsh completions for imagemagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
   binname: lynx-zsh-completion
   visiblename: lynx-zsh-completion
   version: "5.9"
@@ -1181,1649 +910,1764 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: zsh-calendar
-  visiblename: zsh-calendar
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Calendar Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell) (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: zsh-pcre
-  visiblename: zsh-pcre
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: PCRE module for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: zsh-vcs
-  visiblename: zsh-vcs
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Version Control Information module for ZSH (vcs_info)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_20
-  subrepo: main
-  srcname: zsh
-  binname: zsh-zftp
-  visiblename: zsh-zftp
-  version: "5.9"
-  origversion: 5.9-r3
-  status: outdated
-  summary: Zftp Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: android-tools-zsh-completion
-  visiblename: android-tools-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for android-tools
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: bzr-zsh-completion
-  visiblename: bzr-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for bzr
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: composer-zsh-completion
-  visiblename: composer-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for composer
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: cvs-zsh-completion
-  visiblename: cvs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for cvs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: gcc-zsh-completion
-  visiblename: gcc-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for gcc
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: git-zsh-completion
-  visiblename: git-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for git
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: graphicsmagick-zsh-completion
-  visiblename: graphicsmagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for graphicsmagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: imagemagick-zsh-completion
-  visiblename: imagemagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for imagemagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: lynx-zsh-completion
-  visiblename: lynx-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for lynx
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: postgresql-zsh-completion
-  visiblename: postgresql-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for postgresql
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: rsync-zsh-completion
-  visiblename: rsync-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for rsync
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: subversion-zsh-completion
-  visiblename: subversion-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for subversion
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: tmux-zsh-completion
-  visiblename: tmux-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for tmux
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: zfs-zsh-completion
-  visiblename: zfs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zsh completions for zfs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: zsh-calendar
-  visiblename: zsh-calendar
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Calendar Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell) (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: zsh-pcre
-  visiblename: zsh-pcre
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: PCRE module for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: zsh-vcs
-  visiblename: zsh-vcs
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Version Control Information module for ZSH (vcs_info)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_21
-  subrepo: main
-  srcname: zsh
-  binname: zsh-zftp
-  visiblename: zsh-zftp
-  version: "5.9"
-  origversion: 5.9-r4
-  status: outdated
-  summary: Zftp Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: android-tools-zsh-completion
-  visiblename: android-tools-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for android-tools
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: bzr-zsh-completion
-  visiblename: bzr-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for bzr
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: composer-zsh-completion
-  visiblename: composer-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for composer
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: cvs-zsh-completion
-  visiblename: cvs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for cvs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: gcc-zsh-completion
-  visiblename: gcc-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for gcc
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: git-zsh-completion
-  visiblename: git-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for git
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: graphicsmagick-zsh-completion
-  visiblename: graphicsmagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for graphicsmagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: imagemagick-zsh-completion
-  visiblename: imagemagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for imagemagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: lynx-zsh-completion
-  visiblename: lynx-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for lynx
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: postgresql-zsh-completion
-  visiblename: postgresql-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for postgresql
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: rsync-zsh-completion
-  visiblename: rsync-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for rsync
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: subversion-zsh-completion
-  visiblename: subversion-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for subversion
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: tmux-zsh-completion
-  visiblename: tmux-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for tmux
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: zfs-zsh-completion
-  visiblename: zfs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zsh completions for zfs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: zsh-calendar
-  visiblename: zsh-calendar
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Calendar Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell) (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: zsh-pcre
-  visiblename: zsh-pcre
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: PCRE module for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: zsh-vcs
-  visiblename: zsh-vcs
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Version Control Information module for ZSH (vcs_info)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_22
-  subrepo: main
-  srcname: zsh
-  binname: zsh-zftp
-  visiblename: zsh-zftp
-  version: "5.9"
-  origversion: 5.9-r5
-  status: outdated
-  summary: Zftp Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: android-tools-zsh-completion
-  visiblename: android-tools-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for android-tools
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: bzr-zsh-completion
-  visiblename: bzr-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for bzr
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: composer-zsh-completion
-  visiblename: composer-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for composer
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: cvs-zsh-completion
-  visiblename: cvs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for cvs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: gcc-zsh-completion
-  visiblename: gcc-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for gcc
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: git-zsh-completion
-  visiblename: git-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for git
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: graphicsmagick-zsh-completion
-  visiblename: graphicsmagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for graphicsmagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: imagemagick-zsh-completion
-  visiblename: imagemagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for imagemagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: lynx-zsh-completion
-  visiblename: lynx-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for lynx
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: postgresql-zsh-completion
-  visiblename: postgresql-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for postgresql
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: rsync-zsh-completion
-  visiblename: rsync-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for rsync
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: subversion-zsh-completion
-  visiblename: subversion-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for subversion
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: tmux-zsh-completion
-  visiblename: tmux-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for tmux
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: zfs-zsh-completion
-  visiblename: zfs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zsh completions for zfs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: zsh-calendar
-  visiblename: zsh-calendar
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Calendar Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell) (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: zsh-pcre
-  visiblename: zsh-pcre
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: PCRE module for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: zsh-vcs
-  visiblename: zsh-vcs
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Version Control Information module for ZSH (vcs_info)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_23
-  subrepo: main
-  srcname: zsh
-  binname: zsh-zftp
-  visiblename: zsh-zftp
-  version: "5.9"
-  origversion: 5.9-r6
-  status: outdated
-  summary: Zftp Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: android-tools-zsh-completion
-  visiblename: android-tools-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for android-tools
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: bzr-zsh-completion
-  visiblename: bzr-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for bzr
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: composer-zsh-completion
-  visiblename: composer-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for composer
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: cvs-zsh-completion
-  visiblename: cvs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for cvs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: gcc-zsh-completion
-  visiblename: gcc-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for gcc
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: git-zsh-completion
-  visiblename: git-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for git
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: graphicsmagick-zsh-completion
-  visiblename: graphicsmagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for graphicsmagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: imagemagick-zsh-completion
-  visiblename: imagemagick-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for imagemagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: lynx-zsh-completion
-  visiblename: lynx-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for lynx
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: postgresql-zsh-completion
-  visiblename: postgresql-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for postgresql
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: rsync-zsh-completion
-  visiblename: rsync-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for rsync
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: subversion-zsh-completion
-  visiblename: subversion-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for subversion
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: tmux-zsh-completion
-  visiblename: tmux-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for tmux
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: zfs-zsh-completion
-  visiblename: zfs-zsh-completion
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zsh completions for zfs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: zsh-calendar
-  visiblename: zsh-calendar
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Calendar Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Very advanced and programmable command interpreter (shell) (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: zsh-pcre
-  visiblename: zsh-pcre
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: PCRE module for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: zsh-vcs
-  visiblename: zsh-vcs
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Version Control Information module for ZSH (vcs_info)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_24
-  subrepo: main
-  srcname: zsh
-  binname: zsh-zftp
-  visiblename: zsh-zftp
-  version: "5.9"
-  origversion: 5.9-r7
-  status: outdated
-  summary: Zftp Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: android-tools-zsh-completion
-  visiblename: android-tools-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for android-tools
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: bzr-zsh-completion
-  visiblename: bzr-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for bzr
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: composer-zsh-completion
-  visiblename: composer-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for composer
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: cvs-zsh-completion
-  visiblename: cvs-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for cvs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: gcc-zsh-completion
-  visiblename: gcc-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for gcc
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: git-zsh-completion
-  visiblename: git-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for git
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: graphicsmagick-zsh-completion
-  visiblename: graphicsmagick-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for graphicsmagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: imagemagick-zsh-completion
-  visiblename: imagemagick-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for imagemagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: lynx-zsh-completion
-  visiblename: lynx-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for lynx
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: postgresql-zsh-completion
-  visiblename: postgresql-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for postgresql
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: rsync-zsh-completion
-  visiblename: rsync-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for rsync
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: subversion-zsh-completion
-  visiblename: subversion-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for subversion
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: tmux-zsh-completion
-  visiblename: tmux-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for tmux
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: zfs-zsh-completion
-  visiblename: zfs-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for zfs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Very advanced and programmable command interpreter (shell)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: zsh-calendar
-  visiblename: zsh-calendar
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Calendar Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: zsh-vcs
-  visiblename: zsh-vcs
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Version Control Information module for ZSH (vcs_info)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Very advanced and programmable command interpreter (shell) (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: zsh-pcre
-  visiblename: zsh-pcre
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: PCRE module for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: zsh-vcs
-  visiblename: zsh-vcs
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Version Control Information module for ZSH (vcs_info)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_3_25
-  subrepo: main
-  srcname: zsh
-  binname: zsh-zftp
-  visiblename: zsh-zftp
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zftp Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: android-tools-zsh-completion
-  visiblename: android-tools-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for android-tools
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: bzr-zsh-completion
-  visiblename: bzr-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for bzr
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: composer-zsh-completion
-  visiblename: composer-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for composer
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: cvs-zsh-completion
-  visiblename: cvs-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for cvs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: gcc-zsh-completion
-  visiblename: gcc-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for gcc
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: git-zsh-completion
-  visiblename: git-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for git
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: graphicsmagick-zsh-completion
-  visiblename: graphicsmagick-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for graphicsmagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: imagemagick-zsh-completion
-  visiblename: imagemagick-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for imagemagick
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: lynx-zsh-completion
-  visiblename: lynx-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for lynx
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: postgresql-zsh-completion
-  visiblename: postgresql-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for postgresql
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: rsync-zsh-completion
-  visiblename: rsync-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for rsync
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: subversion-zsh-completion
-  visiblename: subversion-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for subversion
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: tmux-zsh-completion
-  visiblename: tmux-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for tmux
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: zfs-zsh-completion
-  visiblename: zfs-zsh-completion
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Zsh completions for zfs
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Very advanced and programmable command interpreter (shell)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: zsh-calendar
-  visiblename: zsh-calendar
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Calendar Function System for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Very advanced and programmable command interpreter (shell) (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: alpine_edge
-  subrepo: main
-  srcname: zsh
-  binname: zsh-pcre
-  visiblename: zsh-pcre
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: PCRE module for ZSH
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT-Modern-Variant AND GPL-2.0-only
-- repo: arch
+- repo: manjaro_unstable
   subrepo: extra
   srcname: zsh
   binname: zsh-doc
   visiblename: zsh-doc
-  version: 5.9.2
-  origversion: 5.9.2-1
+  version: 5.9.3
+  origversion: 5.9.3-1
   status: newest
   summary: Info, HTML and PDF format of the ZSH documentation
   licenses:
     - custom
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: zsh-calendar
+  visiblename: zsh-calendar
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Calendar Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell) (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: zsh-pcre
+  visiblename: zsh-pcre
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: PCRE module for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: zsh-vcs
+  visiblename: zsh-vcs
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Version Control Information module for ZSH (vcs_info)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: zsh-zftp
+  visiblename: zsh-zftp
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zftp Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: android-tools-zsh-completion
+  visiblename: android-tools-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for android-tools
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: bzr-zsh-completion
+  visiblename: bzr-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for bzr
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: composer-zsh-completion
+  visiblename: composer-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for composer
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: cvs-zsh-completion
+  visiblename: cvs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for cvs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: gcc-zsh-completion
+  visiblename: gcc-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for gcc
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: git-zsh-completion
+  visiblename: git-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for git
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: graphicsmagick-zsh-completion
+  visiblename: graphicsmagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for graphicsmagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_20
+  subrepo: main
+  srcname: zsh
+  binname: imagemagick-zsh-completion
+  visiblename: imagemagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r3
+  status: outdated
+  summary: Zsh completions for imagemagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: composer-zsh-completion
+  visiblename: composer-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for composer
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: cvs-zsh-completion
+  visiblename: cvs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for cvs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: gcc-zsh-completion
+  visiblename: gcc-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for gcc
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: git-zsh-completion
+  visiblename: git-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for git
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: graphicsmagick-zsh-completion
+  visiblename: graphicsmagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for graphicsmagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: imagemagick-zsh-completion
+  visiblename: imagemagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for imagemagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: lynx-zsh-completion
+  visiblename: lynx-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for lynx
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: postgresql-zsh-completion
+  visiblename: postgresql-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for postgresql
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
 - repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: zsh-pcre
+  visiblename: zsh-pcre
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: PCRE module for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: rsync-zsh-completion
+  visiblename: rsync-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for rsync
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: subversion-zsh-completion
+  visiblename: subversion-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for subversion
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: tmux-zsh-completion
+  visiblename: tmux-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for tmux
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: zfs-zsh-completion
+  visiblename: zfs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for zfs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: zsh-calendar
+  visiblename: zsh-calendar
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Calendar Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell) (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: zsh-pcre
+  visiblename: zsh-pcre
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: PCRE module for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: zsh-vcs
+  visiblename: zsh-vcs
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Version Control Information module for ZSH (vcs_info)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: zsh-zftp
+  visiblename: zsh-zftp
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zftp Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: android-tools-zsh-completion
+  visiblename: android-tools-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for android-tools
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_21
+  subrepo: main
+  srcname: zsh
+  binname: bzr-zsh-completion
+  visiblename: bzr-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r4
+  status: outdated
+  summary: Zsh completions for bzr
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: android-tools-zsh-completion
+  visiblename: android-tools-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for android-tools
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: bzr-zsh-completion
+  visiblename: bzr-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for bzr
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: composer-zsh-completion
+  visiblename: composer-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for composer
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: cvs-zsh-completion
+  visiblename: cvs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for cvs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: gcc-zsh-completion
+  visiblename: gcc-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for gcc
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: git-zsh-completion
+  visiblename: git-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for git
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: graphicsmagick-zsh-completion
+  visiblename: graphicsmagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for graphicsmagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: imagemagick-zsh-completion
+  visiblename: imagemagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for imagemagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: lynx-zsh-completion
+  visiblename: lynx-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for lynx
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: postgresql-zsh-completion
+  visiblename: postgresql-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for postgresql
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: rsync-zsh-completion
+  visiblename: rsync-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for rsync
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: subversion-zsh-completion
+  visiblename: subversion-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for subversion
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: tmux-zsh-completion
+  visiblename: tmux-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for tmux
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: zfs-zsh-completion
+  visiblename: zfs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zsh completions for zfs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: zsh-calendar
+  visiblename: zsh-calendar
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Calendar Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell) (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: zsh-pcre
+  visiblename: zsh-pcre
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: PCRE module for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: zsh-vcs
+  visiblename: zsh-vcs
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Version Control Information module for ZSH (vcs_info)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_22
+  subrepo: main
+  srcname: zsh
+  binname: zsh-zftp
+  visiblename: zsh-zftp
+  version: "5.9"
+  origversion: 5.9-r5
+  status: outdated
+  summary: Zftp Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: android-tools-zsh-completion
+  visiblename: android-tools-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for android-tools
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: bzr-zsh-completion
+  visiblename: bzr-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for bzr
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: composer-zsh-completion
+  visiblename: composer-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for composer
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: cvs-zsh-completion
+  visiblename: cvs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for cvs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: gcc-zsh-completion
+  visiblename: gcc-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for gcc
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: git-zsh-completion
+  visiblename: git-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for git
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: graphicsmagick-zsh-completion
+  visiblename: graphicsmagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for graphicsmagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: imagemagick-zsh-completion
+  visiblename: imagemagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for imagemagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: lynx-zsh-completion
+  visiblename: lynx-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for lynx
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: postgresql-zsh-completion
+  visiblename: postgresql-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for postgresql
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: rsync-zsh-completion
+  visiblename: rsync-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for rsync
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: subversion-zsh-completion
+  visiblename: subversion-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for subversion
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: tmux-zsh-completion
+  visiblename: tmux-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for tmux
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: zfs-zsh-completion
+  visiblename: zfs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zsh completions for zfs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: zsh-calendar
+  visiblename: zsh-calendar
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Calendar Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell) (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: zsh-pcre
+  visiblename: zsh-pcre
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: PCRE module for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: zsh-vcs
+  visiblename: zsh-vcs
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Version Control Information module for ZSH (vcs_info)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_23
+  subrepo: main
+  srcname: zsh
+  binname: zsh-zftp
+  visiblename: zsh-zftp
+  version: "5.9"
+  origversion: 5.9-r6
+  status: outdated
+  summary: Zftp Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: android-tools-zsh-completion
+  visiblename: android-tools-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for android-tools
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: bzr-zsh-completion
+  visiblename: bzr-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for bzr
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: composer-zsh-completion
+  visiblename: composer-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for composer
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: cvs-zsh-completion
+  visiblename: cvs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for cvs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: gcc-zsh-completion
+  visiblename: gcc-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for gcc
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: git-zsh-completion
+  visiblename: git-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for git
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: graphicsmagick-zsh-completion
+  visiblename: graphicsmagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for graphicsmagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: imagemagick-zsh-completion
+  visiblename: imagemagick-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for imagemagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: lynx-zsh-completion
+  visiblename: lynx-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for lynx
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: postgresql-zsh-completion
+  visiblename: postgresql-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for postgresql
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: rsync-zsh-completion
+  visiblename: rsync-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for rsync
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: subversion-zsh-completion
+  visiblename: subversion-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for subversion
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: tmux-zsh-completion
+  visiblename: tmux-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for tmux
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: zfs-zsh-completion
+  visiblename: zfs-zsh-completion
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zsh completions for zfs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: zsh-calendar
+  visiblename: zsh-calendar
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Calendar Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell) (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: zsh-pcre
+  visiblename: zsh-pcre
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: PCRE module for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: zsh-vcs
+  visiblename: zsh-vcs
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Version Control Information module for ZSH (vcs_info)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_24
+  subrepo: main
+  srcname: zsh
+  binname: zsh-zftp
+  visiblename: zsh-zftp
+  version: "5.9"
+  origversion: 5.9-r7
+  status: outdated
+  summary: Zftp Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: android-tools-zsh-completion
+  visiblename: android-tools-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for android-tools
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: bzr-zsh-completion
+  visiblename: bzr-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for bzr
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: composer-zsh-completion
+  visiblename: composer-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for composer
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: cvs-zsh-completion
+  visiblename: cvs-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for cvs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: gcc-zsh-completion
+  visiblename: gcc-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for gcc
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: git-zsh-completion
+  visiblename: git-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for git
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: graphicsmagick-zsh-completion
+  visiblename: graphicsmagick-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for graphicsmagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: imagemagick-zsh-completion
+  visiblename: imagemagick-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for imagemagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: lynx-zsh-completion
+  visiblename: lynx-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for lynx
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: postgresql-zsh-completion
+  visiblename: postgresql-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for postgresql
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: rsync-zsh-completion
+  visiblename: rsync-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for rsync
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: subversion-zsh-completion
+  visiblename: subversion-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for subversion
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: tmux-zsh-completion
+  visiblename: tmux-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for tmux
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: zfs-zsh-completion
+  visiblename: zfs-zsh-completion
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Zsh completions for zfs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: zsh-vcs
+  visiblename: zsh-vcs
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Version Control Information module for ZSH (vcs_info)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: zsh-calendar
+  visiblename: zsh-calendar
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Calendar Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Very advanced and programmable command interpreter (shell) (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: zsh-pcre
+  visiblename: zsh-pcre
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: PCRE module for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
+  subrepo: main
+  srcname: zsh
+  binname: zsh-vcs
+  visiblename: zsh-vcs
+  version: 5.9.2
+  origversion: 5.9.2-r0
+  status: outdated
+  summary: Version Control Information module for ZSH (vcs_info)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_3_25
   subrepo: main
   srcname: zsh
   binname: zsh-zftp
   visiblename: zsh-zftp
   version: 5.9.2
   origversion: 5.9.2-r0
+  status: outdated
+  summary: Zftp Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: android-tools-zsh-completion
+  visiblename: android-tools-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for android-tools
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: bzr-zsh-completion
+  visiblename: bzr-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for bzr
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: composer-zsh-completion
+  visiblename: composer-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for composer
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: cvs-zsh-completion
+  visiblename: cvs-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for cvs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: gcc-zsh-completion
+  visiblename: gcc-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for gcc
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: git-zsh-completion
+  visiblename: git-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for git
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: graphicsmagick-zsh-completion
+  visiblename: graphicsmagick-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for graphicsmagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: imagemagick-zsh-completion
+  visiblename: imagemagick-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for imagemagick
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: lynx-zsh-completion
+  visiblename: lynx-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for lynx
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: postgresql-zsh-completion
+  visiblename: postgresql-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for postgresql
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: rsync-zsh-completion
+  visiblename: rsync-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for rsync
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: subversion-zsh-completion
+  visiblename: subversion-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for subversion
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: tmux-zsh-completion
+  visiblename: tmux-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for tmux
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: zfs-zsh-completion
+  visiblename: zfs-zsh-completion
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Zsh completions for zfs
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Very advanced and programmable command interpreter (shell)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: zsh-calendar
+  visiblename: zsh-calendar
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Calendar Function System for ZSH
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Very advanced and programmable command interpreter (shell) (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT-Modern-Variant AND GPL-2.0-only
+- repo: chimera
+  subrepo: main
+  srcname: zsh
+  binname: zsh
+  visiblename: zsh
+  version: 5.9.3
+  origversion: 5.9.3-r0
+  status: newest
+  summary: Z shell
+  licenses:
+    - MIT AND GPL-3.0-or-later
+- repo: alpine_edge
+  subrepo: main
+  srcname: zsh
+  binname: zsh-zftp
+  visiblename: zsh-zftp
+  version: 5.9.3
+  origversion: 5.9.3-r0
   status: newest
   summary: Zftp Function System for ZSH
   maintainers:
@@ -2904,18 +2748,6 @@
     - ft@bewatermyfriend.org
     - mika@debian.org
     - richih@debian.org
-- repo: amazon_2
-  srcname: zsh
-  visiblename: zsh
-  version: 5.3.1
-  origversion: 5.3.1-6.amzn2
-  status: legacy
-  summary: Powerful interactive shell
-  licenses:
-    - MIT
-  categories:
-    - System Environment/Shells
-  vulnerable: true
 - repo: apertis_v2025
   subrepo: v2025/development
   srcname: zsh
@@ -2976,10 +2808,21 @@
 - repo: arch
   subrepo: extra
   srcname: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
+  version: 5.9.3
+  origversion: 5.9.3-1
+  status: newest
+  summary: Info, HTML and PDF format of the ZSH documentation
+  licenses:
+    - custom
+- repo: arch
+  subrepo: extra
+  srcname: zsh
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1
+  version: 5.9.3
+  origversion: 5.9.3-1
   status: newest
   summary: A very advanced and programmable command interpreter (shell) for UNIX
   licenses:
@@ -3011,23 +2854,23 @@
 - repo: artix
   subrepo: world
   srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
+  binname: zsh
+  visiblename: zsh
   version: 5.9.2
   origversion: 5.9.2-1
-  status: newest
-  summary: Info, HTML and PDF format of the ZSH documentation
+  status: outdated
+  summary: A very advanced and programmable command interpreter (shell) for UNIX
   licenses:
     - custom
 - repo: artix
   subrepo: world
   srcname: zsh
-  binname: zsh
-  visiblename: zsh
+  binname: zsh-doc
+  visiblename: zsh-doc
   version: 5.9.2
   origversion: 5.9.2-1
-  status: newest
-  summary: A very advanced and programmable command interpreter (shell) for UNIX
+  status: outdated
+  summary: Info, HTML and PDF format of the ZSH documentation
   licenses:
     - custom
 - repo: carbs
@@ -3084,21 +2927,10 @@
 - repo: chimera
   subrepo: main
   srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-r0
-  status: newest
-  summary: Z shell
-  licenses:
-    - MIT AND GPL-3.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: zsh
   binname: zsh-doc
   visiblename: zsh-doc
-  version: 5.9.2
-  origversion: 5.9.2-r0
+  version: 5.9.3
+  origversion: 5.9.3-r0
   status: newest
   summary: Z shell (documentation)
   licenses:
@@ -3108,8 +2940,8 @@
   srcname: zsh
   binname: zsh-man
   visiblename: zsh-man
-  version: 5.9.2
-  origversion: 5.9.2-r0
+  version: 5.9.3
+  origversion: 5.9.3-r0
   status: newest
   summary: Z shell (manual pages)
   licenses:
@@ -3119,7 +2951,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Zsh is a shell designed for interactive use, although it is also a powerful scripting language.
   licenses:
     - ZSH and GPL-2
@@ -3137,7 +2969,7 @@
   subrepo: opt
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Very powerfull shell
@@ -3196,8 +3028,8 @@
     - zsh-dev
   visiblename: zsh
   version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
+  origversion: 5.9.2-2
+  status: outdated
   maintainers:
     - pkg-zsh-devel@lists.alioth.debian.org
     - abe@debian.org
@@ -3218,7 +3050,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: 5.9.2-2
-  status: newest
+  status: outdated
   maintainers:
     - pkg-zsh-devel@lists.alioth.debian.org
     - abe@debian.org
@@ -3273,21 +3105,9 @@
   subrepo: arbor
   srcname: app-shells/zsh
   visiblename: app-shells/zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
-  summary: Feature-rich UNIX Shell designed for interactive use
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - app-shells
-- repo: exherbo
-  subrepo: arbor
-  srcname: app-shells/zsh
-  visiblename: app-shells/zsh
-  version: scm
-  origversion: null
-  status: rolling
   summary: Feature-rich UNIX Shell designed for interactive use
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -3373,21 +3193,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: zsh
-  binnames:
-    - zsh
-    - zsh-html
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-20.fc43
-  status: outdated
-  summary: Powerful interactive shell
-  licenses:
-    - MIT-Modern-Variant AND ISC AND GPL-2.0-only
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: zsh
   binnames:
@@ -3396,6 +3201,21 @@
   visiblename: zsh
   version: "5.9"
   origversion: 5.9-18.fc43
+  status: outdated
+  summary: Powerful interactive shell
+  licenses:
+    - MIT-Modern-Variant AND ISC AND GPL-2.0-only
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: zsh
+  binnames:
+    - zsh
+    - zsh-html
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-20.fc43
   status: outdated
   summary: Powerful interactive shell
   licenses:
@@ -3441,7 +3261,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: 5.9.2-3.fc45
-  status: newest
+  status: outdated
   summary: Powerful interactive shell
   licenses:
     - MIT-Modern-Variant AND ISC AND GPL-2.0-only
@@ -3456,7 +3276,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: 5.9.2-4.fc46
-  status: newest
+  status: outdated
   summary: Powerful interactive shell
   licenses:
     - MIT-Modern-Variant AND ISC AND GPL-2.0-only
@@ -3468,7 +3288,7 @@
   visiblename: shells/zsh
   version: 5.9.2
   origversion: 5.9.2_1
-  status: newest
+  status: outdated
   summary: The Z shell
   maintainers:
     - bapt@freebsd.org
@@ -3493,7 +3313,7 @@
   visiblename: app-shells/zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: UNIX Shell similar to the Korn shell
   maintainers:
     - floppym@gentoo.org
@@ -3536,7 +3356,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Powerful shell for interactive use and scripting
 - repo: gobolinux
   srcname: ZSH
@@ -3550,7 +3370,7 @@
 - repo: haikuports_master
   srcname: app-shells/zsh
   visiblename: app-shells/zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   categories:
@@ -3558,7 +3378,7 @@
 - repo: homebrew
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: UNIX shell (command interpreter)
@@ -3576,7 +3396,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
 - repo: kali_rolling
   subrepo: main
   srcname: zsh
@@ -3588,8 +3408,8 @@
     - zsh-dev
   visiblename: zsh
   version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
+  origversion: 5.9.2-2
+  status: outdated
   maintainers:
     - pkg-zsh-devel@lists.alioth.debian.org
     - abe@debian.org
@@ -3654,7 +3474,7 @@
   visiblename: app-shells/zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: UNIX Shell similar to the Korn shell
   maintainers:
     - floppym@gentoo.org
@@ -3711,7 +3531,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: The Z shell
   maintainers:
     - larryv@macports
@@ -3744,7 +3564,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: 1:5.9.2-1.mga11
-  status: newest
+  status: outdated
   summary: A shell with lots of features
   licenses:
     - MIT
@@ -3753,45 +3573,12 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
-  summary: A very advanced and programmable command interpreter (shell) for UNIX
-  licenses:
-    - custom
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: zsh
   binname: zsh-doc
   visiblename: zsh-doc
   version: 5.9.2
   origversion: 5.9.2-1
-  status: newest
+  status: outdated
   summary: Info, HTML and PDF format of the ZSH documentation
-  licenses:
-    - custom
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
-  summary: Info, HTML and PDF format of the ZSH documentation
-  licenses:
-    - custom
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: zsh
-  binname: zsh
-  visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
-  summary: A very advanced and programmable command interpreter (shell) for UNIX
   licenses:
     - custom
 - repo: manjaro_unstable
@@ -3799,21 +3586,10 @@
   srcname: zsh
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1
+  version: 5.9.3
+  origversion: 5.9.3-1
   status: newest
   summary: A very advanced and programmable command interpreter (shell) for UNIX
-  licenses:
-    - custom
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: zsh
-  binname: zsh-doc
-  visiblename: zsh-doc
-  version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
-  summary: Info, HTML and PDF format of the ZSH documentation
   licenses:
     - custom
 - repo: msys2_msys2
@@ -3823,7 +3599,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: 5.9.2-1
-  status: newest
+  status: outdated
   summary: A very advanced and programmable command interpreter (shell) for UNIX
   licenses:
     - spdx:Zsh
@@ -3834,7 +3610,7 @@
   visiblename: zsh-doc
   version: 5.9.2
   origversion: 5.9.2-1
-  status: newest
+  status: outdated
   summary: Info, HTML and PDF format of the ZSH documentation
   licenses:
     - spdx:Zsh
@@ -3903,7 +3679,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Z shell
   maintainers:
     - mail@pascal-wittmann.de
@@ -3916,7 +3692,7 @@
 - repo: nix_unstable
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Z shell
@@ -3932,7 +3708,7 @@
   srcname: shells/zsh
   binname: zsh
   visiblename: shells/zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Z shell, Bourne shell-compatible
@@ -4015,6 +3791,28 @@
   summary: Z Shell (zsh)
   categories:
     - System/Shells
+- repo: openindiana
+  subrepo: hipster
+  srcname: zsh
+  binname: shell/zsh
+  visiblename: zsh
+  version: 5.9.2
+  origversion: null
+  status: legacy
+  summary: Z Shell (zsh)
+  categories:
+    - System/Shells
+- repo: openindiana
+  subrepo: hipster
+  srcname: zsh
+  binname: shell/zsh
+  visiblename: zsh
+  version: 5.9.3
+  origversion: null
+  status: newest
+  summary: Z Shell (zsh)
+  categories:
+    - System/Shells
 - repo: openkylin_2_0
   subrepo: nile/main
   srcname: zsh
@@ -4089,8 +3887,8 @@
   binnames:
     - zsh
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1mamba
+  version: 5.9.3
+  origversion: 5.9.3-1mamba
   status: newest
   summary: A shell designed for interactive use
   maintainers:
@@ -4127,7 +3925,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: 5.9.2-1
-  status: newest
+  status: outdated
   summary: A shell with lots of features
   maintainers:
     - bero@lindev.ch
@@ -4142,8 +3940,8 @@
     - zsh
     - zsh-doc
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1
+  version: 5.9.3
+  origversion: 5.9.3-1
   status: newest
   summary: A shell with lots of features
   maintainers:
@@ -4175,7 +3973,7 @@
     - zsh-sh
   visiblename: zsh
   version: "5.9"
-  origversion: 5.9-12.6
+  origversion: 5.9-13.1
   status: outdated
   summary: Shell with comprehensive completion
   licenses:
@@ -4190,7 +3988,7 @@
     - zsh-sh
   visiblename: zsh
   version: "5.9"
-  origversion: 5.9-265.59
+  origversion: 5.9-268.3
   status: outdated
   summary: Shell with comprehensive completion
   licenses:
@@ -4216,13 +4014,13 @@
   visiblename: zsh
   version: 5.9.2
   origversion: 5.9.2-r1
-  status: newest
+  status: outdated
   maintainers:
     - openwrt-zsh@mva.name
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: zsh
   binnames:
     - zsh-common
@@ -4243,7 +4041,7 @@
   categories:
     - shells
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: zsh
   binnames:
     - zsh-common
@@ -4266,8 +4064,8 @@
 - repo: pclinuxos
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1pclos2026
+  version: 5.9.3
+  origversion: 5.9.3-1pclos2027
   status: newest
   summary: A shell with lots of features
   categories:
@@ -4276,7 +4074,7 @@
   subrepo: main
   srcname: util/shell/zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Powerful command line shell
@@ -4304,7 +4102,7 @@
   visiblename: shells/zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: The Z shell
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -4316,18 +4114,12 @@
   visiblename: shells/zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: The Z shell
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
     - shells
-- repo: pld
-  srcname: zsh
-  visiblename: zsh
-  version: "5.9"
-  origversion: 5.9-3
-  status: outdated
 - repo: pureos_landing
   subrepo: landing/main
   srcname: zsh
@@ -4402,8 +4194,8 @@
     - zsh-dev
   visiblename: zsh
   version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
+  origversion: 5.9.2-2
+  status: outdated
   maintainers:
     - pkg-zsh-devel@lists.alioth.debian.org
     - abe@debian.org
@@ -4416,7 +4208,7 @@
   srcname: zsh
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Interactive Z Shell
@@ -4463,7 +4255,7 @@
   visiblename: zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: The Z Shell (ZSH) is a powerful, customizable interactive and scripting shell.
   categories:
     - Shell
@@ -4480,7 +4272,7 @@
   subrepo: slackware
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   maintainers:
@@ -4498,7 +4290,7 @@
   subrepo: slackware64
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   maintainers:
@@ -4544,12 +4336,12 @@
   srcname: zsh
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: The Z Shell
   maintainers:
-    - harvey@getsol.us
+    - thanhv@tutamail.com
   licenses:
     - MIT
   categories:
@@ -4558,12 +4350,12 @@
   srcname: zsh
   binname: zsh-dbginfo
   visiblename: zsh-dbginfo
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Debug symbols for zsh
   maintainers:
-    - harvey@getsol.us
+    - thanhv@tutamail.com
   licenses:
     - MIT
   categories:
@@ -4571,7 +4363,7 @@
 - repo: spack
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   maintainers:
@@ -4584,7 +4376,7 @@
   visiblename: bin/zsh
   version: 5.9.2
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -4593,7 +4385,7 @@
   srcname: bin/zsh
   binname: bin/zsh
   visiblename: bin/zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   maintainers:
@@ -4604,8 +4396,8 @@
   subrepo: extra
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1
+  version: 5.9.3
+  origversion: 5.9.3-1
   status: newest
   summary: A very advanced and programmable command interpreter (shell) for UNIX
   maintainers:
@@ -4613,7 +4405,7 @@
 - repo: t2
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Z-Shell
@@ -4623,32 +4415,11 @@
     - GPL
   categories:
     - base/system
-- repo: ubuntu_27_04
-  subrepo: tenacious/main
-  srcname: zsh
-  binnames:
-    - zsh-common
-    - zsh
-    - zsh-doc
-    - zsh-static
-    - zsh-dev
-  visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1ubuntu1
-  status: newest
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - abe@debian.org
-    - ft@bewatermyfriend.org
-    - mika@debian.org
-    - richih@debian.org
-  categories:
-    - shells
 - repo: termux
   srcname: zsh
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
+  version: 5.9.3
   origversion: null
   status: newest
   summary: Shell with lots of features
@@ -4780,13 +4551,58 @@
     - richih@debian.org
   categories:
     - shells
+- repo: ubuntu_27_04
+  subrepo: tenacious/main
+  srcname: zsh
+  binnames:
+    - zsh-common
+    - zsh
+    - zsh-doc
+    - zsh-static
+    - zsh-dev
+  visiblename: zsh
+  version: 5.9.2
+  origversion: 5.9.2-1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - abe@debian.org
+    - ft@bewatermyfriend.org
+    - mika@debian.org
+    - richih@debian.org
+  categories:
+    - shells
+- repo: vaur
+  srcname: zsh-git
+  binname: zsh-doc-git
+  visiblename: zsh-doc-git
+  version: 5.9.0.3.rtest.436.g0cd1b3881
+  origversion: 5.9.0.3.rtest.436.g0cd1b3881-1
+  status: rolling
+  summary: Info, HTML and PDF format of the ZSH documentation
+  maintainers:
+    - a821@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: zsh-git
+  binname: zsh-git
+  visiblename: zsh-git
+  version: 5.9.0.3.rtest.436.g0cd1b3881
+  origversion: 5.9.0.3.rtest.436.g0cd1b3881-1
+  status: rolling
+  summary: A very advanced and programmable command interpreter (shell) for UNIX
+  maintainers:
+    - a821@aur
+  licenses:
+    - custom
 - repo: void_x86_64
   subrepo: x86_64
   srcname: zsh
   binname: zsh
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2_1
+  version: 5.9.3
+  origversion: 5.9.3_1
   status: newest
   summary: Z SHell
   maintainers:
@@ -4798,68 +4614,24 @@
   subrepo: extra
   srcname: zsh
   visiblename: zsh
-  version: 5.9.2
-  origversion: 5.9.2-1
+  version: 5.9.3
+  origversion: 5.9.3-1
   status: newest
   summary: A very advanced and programmable command interpreter (shell) for UNIX
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q227308
-  visiblename: zsh
-  version: 5.9.2
-  origversion: null
-  status: newest
-  summary: Unix shell
-  licenses:
-    - MIT License Modern Variant
 - repo: aix_osp
   srcname: zsh
   visiblename: zsh
-  version: 4.3.12
-  origversion: 4.3.12-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.14
-  origversion: 4.3.14-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.15
-  origversion: 4.3.15-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.15
-  origversion: 4.3.15-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.17
-  origversion: 4.3.17-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 5.0.1
-  origversion: 5.0.1-1
+  version: 5.0.2
+  origversion: 5.0.2-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: zsh
   visiblename: zsh
   version: 5.0.2
-  origversion: 5.0.2-1
+  origversion: 5.0.2-2
   status: legacy
   vulnerable: true
 - repo: aix_osp
@@ -4907,6 +4679,13 @@
 - repo: aix_osp
   srcname: zsh
   visiblename: zsh
+  version: "5.1"
+  origversion: 5.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
   version: "5.2"
   origversion: 5.2-1
   status: legacy
@@ -4932,91 +4711,41 @@
   origversion: 5.4.1-1
   status: legacy
   vulnerable: true
-- repo: aix_osp
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: zsh
+  binnames:
+    - zsh-common
+    - zsh
+    - zsh-doc
+    - zsh-static
+    - zsh-dev
   visiblename: zsh
-  version: 5.4.2
-  origversion: 5.4.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
+  version: 5.9.2
+  origversion: 5.9.2-2
+  status: outdated
+  maintainers:
+    - pkg-zsh-devel@lists.alioth.debian.org
+    - abe@debian.org
+    - ft@bewatermyfriend.org
+    - mika@debian.org
+    - richih@debian.org
+  categories:
+    - shells
+- repo: distri
   srcname: zsh
-  visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: "5.5"
-  origversion: 5.5-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 5.6.1
-  origversion: 5.6.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: "5.6"
-  origversion: 5.6-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
+  binname: zsh
   visiblename: zsh
   version: 5.6.2
-  origversion: 5.6.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 5.7.1
-  origversion: 5.7.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: "5.7"
-  origversion: 5.7-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.11
-  origversion: 4.3.11-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: zsh
-  visiblename: zsh
-  version: 4.3.11
-  origversion: 4.3.11-2
-  status: legacy
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: zsh
-  visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-10.el8
+  origversion: 5.6.2-9
   status: outdated
-  summary: Powerful interactive shell
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
   vulnerable: true
+- repo: pld
+  srcname: zsh
+  visiblename: zsh
+  version: "5.9"
+  origversion: 5.9-3
+  status: outdated
 - repo: almalinux_9
   subrepo: BaseOS
   srcname: zsh
@@ -5037,12 +4766,31 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: eurolinux_8
+  subrepo: baseos
   srcname: zsh
   visiblename: zsh
-  version: 4.3.10
-  origversion: 4.3.10-1
-  status: legacy
+  version: 5.5.1
+  origversion: 5.5.1-6.el8
+  status: outdated
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: zsh
+  visiblename: zsh
+  version: 5.5.1
+  origversion: 5.5.1-6.el8_1.2
+  status: outdated
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: eurolinux_8
   subrepo: baseos
@@ -5087,6 +4835,309 @@
   version: "5.8"
   origversion: 5.8-9.el9
   status: outdated
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: zsh
+  visiblename: zsh
+  version: 5.5.1
+  origversion: 5.5.1-9.el8
+  status: outdated
+  summary: Powerful interactive shell
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: zsh
+  binnames:
+    - zsh
+    - zsh-common
+    - zsh-dev
+    - zsh-doc
+    - zsh-static
+  visiblename: zsh
+  version: "5.8"
+  origversion: 5.8-6+deb11u1
+  status: outdated
+  maintainers:
+    - pkg-zsh-devel@lists.alioth.debian.org
+    - abe@debian.org
+    - ft@bewatermyfriend.org
+    - mika@debian.org
+    - richih@debian.org
+  categories:
+    - shells
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 5.5.1
+  origversion: 5.5.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: "5.5"
+  origversion: 5.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 5.6.1
+  origversion: 5.6.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: "5.6"
+  origversion: 5.6-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.17
+  origversion: 4.3.17-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 5.6.2
+  origversion: 5.6.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 5.7.1
+  origversion: 5.7.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.17
+  origversion: 4.3.17-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 5.0.1
+  origversion: 5.0.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: "5.8"
+  origversion: 5.8-1
+  status: outdated
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 5.0.1
+  origversion: 5.0.1-2
+  status: legacy
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: zsh
+  visiblename: zsh
+  version: 5.5.1
+  origversion: 5.5.1-10.el8
+  status: outdated
+  summary: Powerful interactive shell
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.10
+  origversion: 4.3.10-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.11
+  origversion: 4.3.11-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.11
+  origversion: 4.3.11-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.12
+  origversion: 4.3.12-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.12
+  origversion: 4.3.12-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.14
+  origversion: 4.3.14-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.14
+  origversion: 4.3.14-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.15
+  origversion: 4.3.15-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: zsh
+  visiblename: zsh
+  version: 4.3.15
+  origversion: 4.3.15-2
+  status: legacy
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: zsh
+  visiblename: zsh
+  version: 5.0.2
+  origversion: 5.0.2-14.15.amzn1
+  status: outdated
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Shells
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: zsh
+  visiblename: zsh
+  version: 5.0.2
+  origversion: 5.0.2-31.17.amzn1
+  status: outdated
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Shells
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: zsh
+  visiblename: zsh
+  version: 5.0.2
+  origversion: 5.0.2-33.18.amzn1
+  status: outdated
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Shells
+  vulnerable: true
+- repo: amazon_2
+  srcname: zsh
+  visiblename: zsh
+  version: 5.3.1
+  origversion: 5.3.1-6.amzn2
+  status: legacy
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Shells
+  vulnerable: true
+- repo: amazon_2
+  srcname: zsh
+  visiblename: zsh
+  version: 5.3.1
+  origversion: 5.3.1-7.amzn2
+  status: legacy
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - System Environment/Shells
+  vulnerable: true
+- repo: amazon_2
+  srcname: zsh
+  visiblename: zsh
+  version: 5.5.1
+  origversion: 5.5.1-1.amzn2.0.2
+  status: legacy
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: zsh
+  visiblename: zsh
+  version: 5.5.1
+  origversion: 5.5.1-1.amzn2
+  status: legacy
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: zsh
+  visiblename: zsh
+  version: 5.5.1
+  origversion: 5.5.1-2.amzn2.0.1
+  status: legacy
+  summary: Powerful interactive shell
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: zsh
+  visiblename: zsh
+  version: 5.7.1
+  origversion: 5.7.1-6.amzn2.0.1
+  status: legacy
   summary: Powerful interactive shell
   licenses:
     - MIT
@@ -5162,21 +5213,6 @@
   visiblename: zsh
   version: 5.5.1
   origversion: 5.5.1-6.el8_1.2
-  status: outdated
-  summary: Powerful interactive shell
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
-  srcname: zsh
-  visiblename: zsh
-  version: 5.5.1
-  origversion: 5.5.1-9.el8
   status: outdated
   summary: Powerful interactive shell
   maintainers:
@@ -5478,28 +5514,6 @@
   categories:
     - shells
   vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: zsh
-  binnames:
-    - zsh
-    - zsh-common
-    - zsh-dev
-    - zsh-doc
-    - zsh-static
-  visiblename: zsh
-  version: "5.8"
-  origversion: 5.8-6+deb11u1
-  status: outdated
-  maintainers:
-    - pkg-zsh-devel@lists.alioth.debian.org
-    - abe@debian.org
-    - ft@bewatermyfriend.org
-    - mika@debian.org
-    - richih@debian.org
-  categories:
-    - shells
-  vulnerable: true
 - repo: rocky_8
   subrepo: BaseOS
   srcname: zsh
@@ -5579,32 +5593,6 @@
     - Unspecified
   vulnerable: true
 - repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: zsh
-  binnames:
-    - zsh
-    - zsh-common
-    - zsh-doc
-    - zsh-static
-    - zsh-dev
-    - zsh-dbg
-    - zsh-beta
-    - zsh-beta-doc
-  visiblename: zsh
-  version: 5.0.2
-  origversion: 5.0.2-3ubuntu6
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - abe@debian.org
-    - clint@debian.org
-    - ft@bewatermyfriend.org
-    - mika@debian.org
-    - richih.mailinglist@gmail.com
-  categories:
-    - shells
-  vulnerable: true
-- repo: ubuntu_14_04
   subrepo: trusty-updates/main
   srcname: zsh
   binnames:
@@ -5619,6 +5607,32 @@
   visiblename: zsh
   version: 5.0.2
   origversion: 5.0.2-3ubuntu6.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - abe@debian.org
+    - clint@debian.org
+    - ft@bewatermyfriend.org
+    - mika@debian.org
+    - richih.mailinglist@gmail.com
+  categories:
+    - shells
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty/main
+  srcname: zsh
+  binnames:
+    - zsh
+    - zsh-common
+    - zsh-doc
+    - zsh-static
+    - zsh-dev
+    - zsh-dbg
+    - zsh-beta
+    - zsh-beta-doc
+  visiblename: zsh
+  version: 5.0.2
+  origversion: 5.0.2-3ubuntu6
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -5703,28 +5717,6 @@
     - shells
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: zsh
-  binnames:
-    - zsh-common
-    - zsh
-    - zsh-doc
-    - zsh-static
-    - zsh-dev
-  visiblename: zsh
-  version: 5.4.2
-  origversion: 5.4.2-3ubuntu3.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - abe@debian.org
-    - ft@bewatermyfriend.org
-    - mika@debian.org
-    - richih@debian.org
-  categories:
-    - shells
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: zsh
   binnames:
@@ -5746,8 +5738,8 @@
   categories:
     - shells
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal-updates/main
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
   srcname: zsh
   binnames:
     - zsh-common
@@ -5756,8 +5748,8 @@
     - zsh-static
     - zsh-dev
   visiblename: zsh
-  version: "5.8"
-  origversion: 5.8-3ubuntu1.1
+  version: 5.4.2
+  origversion: 5.4.2-3ubuntu3.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -5780,6 +5772,28 @@
   visiblename: zsh
   version: "5.8"
   origversion: 5.8-3ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - abe@debian.org
+    - ft@bewatermyfriend.org
+    - mika@debian.org
+    - richih@debian.org
+  categories:
+    - shells
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: zsh
+  binnames:
+    - zsh-common
+    - zsh
+    - zsh-doc
+    - zsh-static
+    - zsh-dev
+  visiblename: zsh
+  version: "5.8"
+  origversion: 5.8-3ubuntu1.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
