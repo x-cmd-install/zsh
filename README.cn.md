@@ -32,7 +32,7 @@ x install zsh
 
 ## 流行度
 
-- **Star**: 4,366 · **Fork**: 528 · **开放 issue**: 0 · **贡献者**: 293
+- **Star**: 4,367 · **Fork**: 528 · **开放 issue**: 0 · **贡献者**: 293
 
 ## 累计统计
 
@@ -42,31 +42,12 @@ x install zsh
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 2 | 0 | 0 | 19 |
-| last60d | 2026-10-28 | 0 | 0 | 3 | 0 | 0 | 33 |
-| 90d | 2026-09-28 | 0 | 0 | 4 | 0 | 0 | 44 |
-| last180d | 2026-06-30 | 0 | 0 | 5 | 0 | 0 | 118 |
-| 360d | 2026-01-01 | 0 | 0 | 9 | 0 | 0 | 411 |
-| last720d | 2025-01-06 | 0 | 0 | 9 | 0 | 0 | 659 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zsh) 上共有 **437** 个发行版报告此项目。**53** 个 ✅ 已是最新上游版本，**321** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.9.2` | ⚠️ outdated |
-| Debian 14 | `5.9.2` | ⚠️ outdated |
-| Debian 13 | `5.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.9` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.9` | ⚠️ outdated |
-| Arch | `5.9.3` | ✅ latest |
-| Homebrew | `5.9.3` | ✅ latest |
-| Fedora rawhide | `5.9.2` | ⚠️ outdated |
-| Nix unstable | `5.9.3` | ✅ latest |
-| Void | `5.9.3` | ✅ latest |
-| Alpine edge | `5.9.3` | ✅ latest |
-| openSUSE Tumbleweed | `5.9` | ⚠️ outdated |
+| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 0 | 19 |
+| last60d | 2026-10-29 | 0 | 0 | 2 | 0 | 0 | 33 |
+| 90d | 2026-09-29 | 0 | 0 | 4 | 0 | 0 | 44 |
+| last180d | 2026-07-01 | 0 | 0 | 5 | 0 | 0 | 118 |
+| 360d | 2026-01-02 | 0 | 0 | 9 | 0 | 0 | 411 |
+| last720d | 2025-01-07 | 0 | 0 | 9 | 0 | 0 | 659 |
 
 ## 改进这些数据
 
@@ -77,4 +58,4 @@ zsh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:40:12Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:33:00Z._
