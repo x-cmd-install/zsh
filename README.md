@@ -32,7 +32,7 @@ Total: **122,064** lines of code across **135** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,368 · **Forks**: 528 · **Open issues**: 0 · **Contributors**: 297
+- **Stars**: 4,370 · **Forks**: 529 · **Open issues**: 0 · **Contributors**: 297
 
 ## Totals (cumulative)
 
@@ -42,31 +42,12 @@ Total: **122,064** lines of code across **135** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 24 |
-| last60d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 38 |
-| 90d | 2026-09-30 | 0 | 0 | 3 | 0 | 0 | 49 |
-| last180d | 2026-07-02 | 0 | 0 | 4 | 0 | 0 | 123 |
-| 360d | 2026-01-03 | 0 | 0 | 8 | 0 | 0 | 416 |
-| last720d | 2025-01-08 | 0 | 0 | 8 | 0 | 0 | 664 |
-
-## Distribution status
-
-Reported by **437** distros on [repology.org](https://repology.org/project/zsh). **57** are ✅ on the latest upstream release, **317** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.9.2` | ⚠️ outdated |
-| Debian 14 | `5.9.2` | ⚠️ outdated |
-| Debian 13 | `5.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.9` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.9` | ⚠️ outdated |
-| Arch | `5.9.3` | ✅ latest |
-| Homebrew | `5.9.3` | ✅ latest |
-| Fedora rawhide | `5.9.2` | ⚠️ outdated |
-| Nix unstable | `5.9.3` | ✅ latest |
-| Void | `5.9.3` | ✅ latest |
-| Alpine edge | `5.9.3` | ✅ latest |
-| openSUSE Tumbleweed | `5.9` | ⚠️ outdated |
+| 30d | 2026-11-30 | 0 | 0 | 1 | 0 | 0 | 24 |
+| last60d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 38 |
+| 90d | 2026-10-01 | 0 | 0 | 3 | 0 | 0 | 49 |
+| last180d | 2026-07-03 | 0 | 0 | 4 | 0 | 0 | 123 |
+| 360d | 2026-01-04 | 0 | 0 | 8 | 0 | 0 | 416 |
+| last720d | 2025-01-09 | 0 | 0 | 8 | 0 | 0 | 664 |
 
 ## Improve this data
 
@@ -77,4 +58,4 @@ Install metadata for zsh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:11:38Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:59Z._
