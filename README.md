@@ -32,22 +32,22 @@ Total: **122,068** lines of code across **135** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,371 · **Forks**: 529 · **Open issues**: 0 · **Contributors**: 299
+- **Stars**: 4,372 · **Forks**: 528 · **Open issues**: 0 · **Contributors**: 299
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 13016
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 13017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 0 | 29 |
-| last60d | 2026-11-01 | 0 | 0 | 1 | 0 | 0 | 43 |
-| 90d | 2026-10-02 | 0 | 0 | 3 | 0 | 0 | 54 |
-| last180d | 2026-07-04 | 0 | 0 | 4 | 0 | 0 | 129 |
-| 360d | 2026-01-05 | 0 | 0 | 8 | 0 | 0 | 422 |
-| last720d | 2025-01-10 | 0 | 0 | 8 | 0 | 0 | 670 |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 30 |
+| last60d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 44 |
+| 90d | 2026-10-03 | 0 | 0 | 3 | 0 | 0 | 55 |
+| last180d | 2026-07-05 | 0 | 0 | 4 | 0 | 0 | 130 |
+| 360d | 2026-01-06 | 0 | 0 | 8 | 0 | 0 | 423 |
+| last720d | 2025-01-11 | 0 | 0 | 8 | 0 | 0 | 671 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for zsh lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:35:49Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:46:06Z._
